@@ -50,7 +50,7 @@ AgriTech is an innovative web platform designed to empower farmers and agricultu
 
 ## 👥 Team Members & Roles
 
-- **[VEERESH PUJAR](https://github.com/veeresh0071/)** – Project Lead & Web Developer  & Machine Learning Engineer
+- **[VEERESH PUJAR](https://github.com/veeresh0071/)** – Web Developer  & Machine Learning Engineer
 - **[H Shekhar]** – Machine Learning Engineer & Backend Developer
 - **[Samarth M jodatti]** – Machine Learning Engineer & Backend Developer
 - **[Sachingouda Goudar]** – Machine Learning Engineer & Backend Developer
